@@ -1,0 +1,12 @@
+{
+  "study": "KSR-22-ULTIMATE-RSI-EVOLUTION",
+  "seal": "OMEGA-000001637",
+  "verdict": "ALLOWED",
+  "headline": "KSR-22 Ultimate RSI Evolution (OMEGA-000001637 ALLOWED): 64 confirmatory worlds (2 salts, 7 gens, 13 arms, $0 API); KSR22_FULL 0.1920 vs Frozen KSR-21 0.1789 (H01 +0.0131, NOT_SUPPORTED), NR_MATCHED 0.1839 (NOT_SUPPORTED), NR_2X 0.1825 (NOT_SUPPORTED); 2nd-order G7-G1 -0.0007 (NOT_SUPPORTED); 2/18 Holm confirmatory; offline 12/12; tamper 12/12; 0 external reproductions.",
+  "bundle": "ksr22-ultimate-rsi-evolution-2026-12-02",
+  "page": "/ksr22.html",
+  "paper": "/paper.html",
+  "pdf": "/paper-ksr22.pdf",
+  "merkle_root": "aa82f76d73dc4fd788cba165490afe2f8670eb611194ec66cb89e5f35db67e46",
+  "recorded_at": "2026-12-02T11:26:02Z"
+}

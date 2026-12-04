@@ -1,0 +1,104 @@
+{
+  "schema": "cain42.ksr22.publication-manifest.v1",
+  "study": "KSR-22-ULTIMATE-RSI-EVOLUTION",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "published_at": "2026-12-02T11:26:05Z",
+  "bundle_name": "ksr22-ultimate-rsi-evolution-2026-12-02",
+  "omega_seal": "OMEGA-000001637",
+  "omega_verdict": "ALLOWED",
+  "merkle_root": "aa82f76d73dc4fd788cba165490afe2f8670eb611194ec66cb89e5f35db67e46",
+  "pdf_sha256": "dd2ca33f6ab6282d69f8fb66c5ae43850ef1c8cd3a65545adced7af9b8ebcdf5",
+  "paper_md_sha256": "d9f09e50374f0ced4792f65c4cdd2e4e6e7c90f0f5c0695572543dc5f123ee5a",
+  "homes_updated": 3,
+  "hf_files_pushed": 15,
+  "hf_error": null,
+  "web_all_verified": true,
+  "hf_verified": true,
+  "endpoints": [
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 250000
+    },
+    {
+      "url": "https://cainstudio.online/paper.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 80003
+    },
+    {
+      "url": "https://cainstudio.online/paper-ksr22.pdf",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 40475
+    },
+    {
+      "url": "https://cainstudio.online/ksr22.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 57249
+    },
+    {
+      "url": "https://cainstudio.online/ksr22-snapshot.json",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 6434
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 242469
+    },
+    {
+      "url": "https://mcpgate.online/paper.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 75350
+    },
+    {
+      "url": "https://mcpgate.online/paper-ksr22.pdf",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 40475
+    },
+    {
+      "url": "https://mcpgate.online/ksr22.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 52596
+    },
+    {
+      "url": "https://clawx.click/",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 250000
+    },
+    {
+      "url": "https://clawx.click/paper.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 66295
+    },
+    {
+      "url": "https://clawx.click/ksr22.html",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 43541
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr22-ultimate-rsi-evolution-2026-12-02/MERKLE_ROOT.txt",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 65
+    },
+    {
+      "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+      "http_status": 200,
+      "verified_content": true,
+      "bytes_read": 32132
+    }
+  ]
+}
